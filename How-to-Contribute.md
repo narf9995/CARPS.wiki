@@ -63,4 +63,4 @@ It is extremely important:
 
 # Footnote
 
-*(I copied this from a Yahoo Repo Wiki & edited it to suite my needs. If there is an error in this page, please contact me)*
+*(This was copied from a Yahoo Repo Wiki & edited it to suite our needs. If there is an error in this page, please contact us.)*
