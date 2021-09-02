@@ -61,6 +61,6 @@ It is extremely important:
 - **NOT** to remove/modify the existing commits on that branch
 
 
-# Footnote
+# (Footnote)
 
 *(This was copied from a Yahoo Repo Wiki & edited to suite our needs. If there is an error in this page, please contact us.)*
