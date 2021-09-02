@@ -2,7 +2,7 @@
 
 So, you want to help us make CARPS better? Our development model is, essentially, a pull based model with a consensus building phase modeled after the Apache's voting process.
 We don't have a formal role of a committer, though (remember -- we are following a pull, not a push model for applying changes).
-In fact, according to our policy nobody can ever commit his or her own changes.
+Ideally, nobody can ever commit his or her own changes. Although this may occur in the early stages of the project, once official releases begin this policy will be enforced.
 
 
 # What to consider before contributing
