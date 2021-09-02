@@ -31,9 +31,9 @@ You're still convinced that CARPS needs to be modified in order to handle your p
 
 3. Fork CARPS into your very own GitHub repository
 
-5. Create a topic branch with its name corresponding to the github issue ID you were assigned when you opened the issue in step 2. E.g. if your issues happens to be #14 and your forked repo is at github.com/grace/CARPS:
+5. Create a topic branch with its name corresponding to the github issue ID you were assigned when you opened the issue in step 2. E.g. if your issues happens to be #14 and your forked repo is at github.com/narf9995/CARPS:
 
-        $ git clone git@github.com/grace/CARPS.git
+        $ git clone git@github.com/narf9995/CARPS.git
         $ cd CARPS.git
         $ git branch CARPS-14 master
 
@@ -61,6 +61,6 @@ It is extremely important:
 - **NOT** to remove/modify the existing commits on that branch
 
 
-# (Footnote)
+# [Footnote]
 
 *(This was copied from a Yahoo Repo Wiki & edited to suite our needs. If there is an error in this page, please contact us.)*
