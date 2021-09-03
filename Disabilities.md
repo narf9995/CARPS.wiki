@@ -4,4 +4,4 @@
 [Accessibility in Tech: a11y](https://www.boia.org/blog/what-is-a11y)
 
 [WCAG Guidelines](
-[https://www.w3.org/WAI/standards-guidelines/wcag/)
+https://www.w3.org/WAI/standards-guidelines/wcag/)
