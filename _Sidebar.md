@@ -5,7 +5,9 @@ Development:
 
 - [Version Schema](https://github.com/narf9995/CARP/wiki/Versioning-Schema)
 
-[Accessibility](https://github.com/narf9995/CARPS/wiki/Accessibility)
+- [Accessibility](https://github.com/narf9995/CARPS/wiki/Accessibility)
+
+- [Citations & Links](https://github.com/narf9995/CARPS)/wiki/Citations-&-Links
 
 Project Info:
 
