@@ -1,12 +1,12 @@
-Branch and release maintenance for the [Project Name] project.
+Branch and release maintenance for the CARPS project.
 
 ## Introduction
 
-This document provides details about [Project Name] releases.
+This document provides details about CARPS releases.
 
 ## Versioning
 
-The [Project Name] project uses [semantic versioning](http://semver.org/) for all releases.
+The CARPS project uses [semantic versioning](http://semver.org/) for all releases.
 Semantic versions are comprised of three fields in the form:
 
 ```
@@ -33,14 +33,14 @@ when they must upgrade compared with when they might want to upgrade:
 ## Release Strategy
 
 Any new features added since the last release will be available in the next minor release. These will include bug fixes as well. 
-To facilitate a stable user environment, [Project Name] provides stable branch-based releases and a master branch release.
+To facilitate a stable user environment, CARPS provides stable branch-based releases and a master branch release.
 
 ## Stable branch patch criteria
 
 No new features should be introduced to stable branches. This is intended to limit risk to users, providing only bug and security fixes.
 
 ## Branch Management
-[Project Name] will maintain two stable release branches in addition to the master branch.
+CARPS will maintain two stable release branches in addition to the master branch.
 Once a new MAJOR or MINOR release is created from master, a new stable branch is created for the prior MAJOR or MINOR release and the older stable branch is no longer maintained. 
 It is recommended to use the latest stable branch available.
 
@@ -104,22 +104,22 @@ If there is urgent need for a fix, a patch release will be made as soon as possi
 Major releases are less frequent in order to provide a more stable baseline for users.
 
 ### Compatibility
-As stated in the versioning section, [Project Name] promises no compatibility between Major releases (although some may exist).
-[Project Name] will try to insure external data & modules will be compatible by using YAML & other such standards, but due to the current teams lack of knowledge on the topic, makes no guarantee whether that goal will be achieved.
+As stated in the versioning section, CARPS promises no compatibility between Major releases (although some may exist).
+CARPS will try to insure external data & modules will be compatible by using YAML & other such standards, but due to the current teams lack of knowledge on the topic, makes no guarantee whether that goal will be achieved.
 
 ## Minor releases
 
 ###  Frequency
 Minor releases will be more frequent.
-Especially in Branch and release maintenance for the [Project Name] project.
+Especially in Branch and release maintenance for the CARPS project.
 
 ## Introduction
 
-This document provides details about [Project Name] releases.
+This document provides details about CARPS releases.
 
 ## Versioning
 
-The [Project Name] project uses [semantic versioning](http://semver.org/) for all releases.
+The CARPS project uses [semantic versioning](http://semver.org/) for all releases.
 Semantic versions are comprised of three fields in the form:
 
 ```
@@ -146,14 +146,14 @@ when they must upgrade compared with when they might want to upgrade:
 ## Release Strategy
 
 Any new features added since the last release will be available in the next minor release. These will include bug fixes as well. 
-To facilitate a stable user environment, [Project Name] provides stable branch-based releases and a master branch release.
+To facilitate a stable user environment, CARPS provides stable branch-based releases and a master branch release.
 
 ## Stable branch patch criteria
 
 No new features should be introduced to stable branches. This is intended to limit risk to users, providing only bug and security fixes.
 
 ## Branch Management
-[Project Name] will maintain two stable release branches in addition to the master branch.
+CARPS will maintain two stable release branches in addition to the master branch.
 Once a new MAJOR or MINOR release is created from master, a new stable branch is created for the prior MAJOR or MINOR release and the older stable branch is no longer maintained. 
 It is recommended to use the latest stable branch available.
 
@@ -217,8 +217,8 @@ If there is urgent need for a fix, a patch release will be made as soon as possi
 Major releases are less frequent in order to provide a more stable baseline for users.
 
 ### Compatibility
-As stated in the versioning section, [Project Name] promises no compatibility between Major releases (although some may exist).
-[Project Name] will try to insure external data & modules will be compatible by using YAML & other such standards, but due to the current teams lack of knowledge on the topic, makes no guarantee whether that goal will be achieved.
+As stated in the versioning section, CARPS promises no compatibility between Major releases (although some may exist).
+CARPS will try to insure external data & modules will be compatible by using YAML & other such standards, but due to the current teams lack of knowledge on the topic, makes no guarantee whether that goal will be achieved.
 
 ## Minor releases
 
@@ -228,9 +228,9 @@ Especially in early development.
 This may change slightly or develop a regular cadence as development shifts from initial creation to bug fixing, adding features, & responding to community feedback
 
 ### Compatibility
-[Project Name] aims to provide compatibility between components that are within one Minor release of each other.
+CARPS aims to provide compatibility between components that are within one Minor release of each other.
 early development.
 This may change slightly or develop a regular cadence as development shifts from initial creation to bug fixing, adding features, & responding to community feedback
 
 ### Compatibility
-[Project Name] aims to provide compatibility between components that are within one Minor release of each other.
+CARPS aims to provide compatibility between components that are within one Minor release of each other.
